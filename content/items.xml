@@ -5,6 +5,6 @@
 	gfx="test_item.png"
 	description="Absolutely test"
 	quality="5"
-	cache="damage"
+	cache="damage familiars"
 	/>
 </items>

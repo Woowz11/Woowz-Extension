@@ -1,0 +1,11 @@
+<entities anm2root="gfx/" version="5">
+
+	<entity
+	anm2path="familiar/test_item.anm2"
+	friction="1"
+	id="3"
+	name="Woowz Extension Test Item"
+	shadowSize="8"
+    />
+
+</entities>
