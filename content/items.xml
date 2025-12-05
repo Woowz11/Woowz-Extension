@@ -1,0 +1,10 @@
+<items gfxroot="gfx/items/" version="1">
+	<passive 
+	id="1"
+	name="Woowz Extension Test Item"
+	gfx="test_item.png"
+	description="Absolutely test"
+	quality="2"
+	cache="damage"
+	/>
+</items>
