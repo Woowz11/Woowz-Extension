@@ -1,5 +1,5 @@
 <AnimatedActor>
-	<Info CreatedBy="woowz11" CreatedOn="05.12.2025 20:52:13" Version="109" Fps="30"/>
+	<Info CreatedBy="Woowz11" CreatedOn="05.12.2025 20:52:13" Version="109" Fps="30"/>
 	<Content>
 		<Spritesheets>
 			<Spritesheet Path="test_item.png" Id="0"/>

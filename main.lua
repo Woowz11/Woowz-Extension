@@ -10,4 +10,12 @@ F_TestItem = Isaac.GetEntityVariantByName("Woowz Extension Test Item")
 
 include("scripts/Callbacks")
 
+-- /* ======================================================== */
+
+function Mod:TotalCollectible(Collectible, Player)
+	return Player:GetEffects():GetCollectibleEffectNum(Collectible) + Player:GetCollectibleNum(Collectible)
+end
+
+-- /* ======================================================== */
+
 return Mod

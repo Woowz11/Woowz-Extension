@@ -1,4 +1,4 @@
-<items gfxroot="gfx/items/" version="1">
+<items gfxroot="gfx/items/" deathanm2="gfx/death_items.anm2" version="1">
 	<passive 
 	id="0"
 	name="Woowz Extension Test Item"
